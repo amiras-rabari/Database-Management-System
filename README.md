@@ -102,7 +102,7 @@ The `shell` is the whole system in one program: type SQL at the `db> ` prompt (o
 
 ## Documentation
 
-Design decisions are logged one per line in [`DECISIONS.md`](DECISIONS.md). Per-module design documents and measurement reports: `DESIGN_M1–4.md`, `REPORT_M1/M2/M4.md`, `GRAMMAR_SQL.md`, `ARCHITECTURE.md`.
+Design decisions are logged one per line in [`DECISIONS.md`](DECISIONS.md) (private). Per-module design documents and measurement reports: `DESIGN_M1–4.md`, `REPORT_M1/M2/M4.md`, `GRAMMAR_SQL.md`, `ARCHITECTURE.md`.
 
 ---
 
